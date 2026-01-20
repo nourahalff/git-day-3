@@ -1,3 +1,3 @@
 void main(){
-  print("Hello");
+  print("Hello class day3");
 }
